@@ -1,0 +1,6 @@
+raw_dat/
+archive/
+*.pt
+*.npy
+*.csv
+__pycache__/
